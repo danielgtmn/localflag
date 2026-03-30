@@ -10,8 +10,8 @@
   },
   "devDependencies": {
     "prettier": "^3.8.1",
-    "turbo": "^2.8.3",
-    "typescript": "5.9.3"
+    "turbo": "^2.8.21",
+    "typescript": "6.0.2"
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {
